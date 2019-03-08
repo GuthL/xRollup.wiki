@@ -2,7 +2,7 @@
 ## State
 * mapping (address => uint128) registeredKeys
 * mapping (address => uint128) deposits
-* uint128 state
+* uint256 state
 
 ## Events
 * KeyRegistered(address, publicKey)
@@ -13,11 +13,11 @@
 
 ## Functions
 ### User Related
-* registerKey (publicKey)
+* registerKeyAndDeposit (amount, tokenAddress, publicKey)
 
 A sender can associate a public key with it's address. Approver listens to this and adds it to it's mapping.
 
-* depositFunds(fund amount)
+* depositFunds(amount)
 
 User deposits tokens into contract. Approver listens to this and adds to state.
 
