@@ -1,6 +1,8 @@
 # Main Contract
 ## State
 * mapping (address => uint128) registeredKeys
+* mapping (address => uint128) deposits
+* uint128 state
 
 ## Events
 * KeyRegistered(address, publicKey)
@@ -27,4 +29,5 @@ Can you withdraw a certain amount, or can you only withdraw all your funds?
 * getState()
 
 * setState(state) onlyApprover
+
 The approver updates the state often. It's checked via verification function and rejected if wrong
