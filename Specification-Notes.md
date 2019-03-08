@@ -31,3 +31,7 @@ Can you withdraw a certain amount, or can you only withdraw all your funds?
 * setState(state) onlyApprover
 
 The approver updates the state often. It's checked via verification function and rejected if wrong
+
+* verifyState(state)
+
+This uses the 'magic verifier' contract
